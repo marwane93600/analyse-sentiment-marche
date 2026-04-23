@@ -3,6 +3,7 @@ requests
 pandas
 matplotlib
 textblob
+textblob-fr
 nltk
 python-dotenv
 pytest

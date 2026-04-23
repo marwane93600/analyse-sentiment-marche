@@ -1,4 +1,7 @@
 
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'src'))
+
 import math
 from sentiment_utils import get_sentiment_label, get_polarity
 
