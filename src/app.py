@@ -2,6 +2,10 @@
 import os
 import ssl
 import sys
+
+# Assure que le dossier src/ est dans le path (import sentiment_utils)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 import requests
 import pandas as pd
 import matplotlib.pyplot as plt
