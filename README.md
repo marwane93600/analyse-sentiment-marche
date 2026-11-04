@@ -58,6 +58,18 @@ python src/app.py
 pytest tests/ -v
 ```
 
+## Comparaison avec un modèle français
+
+`src/comparer_modeles.py` compare TextBlob à DistilCamemBERT-Sentiment, entraîné sur des avis Amazon et Allociné. Sur 97 articles sans doublon :
+
+| Ton | TextBlob | DistilCamemBERT |
+|-----|----------|-----------------|
+| Neutre | 80 | 0 |
+| Positif | 8 | 85 |
+| Négatif | 9 | 12 |
+
+Les deux outils ne sont d'accord que sur 8 articles et se contredisent sur 9. Il n'y a pas de classement humain de référence, donc ce test ne dit pas lequel a raison. Le modèle n'a pas été entraîné sur ce type de texte, et le ton d'un article est difficile à trancher, même à la main.
+
 ## Stack technique
 
 | Outil | Usage |
